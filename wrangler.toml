@@ -1,0 +1,18 @@
+name = "cf-mail-555123"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cf_mail_db"
+database_id = "538cad2d-09f3-473f-9d1c-25a606f63500"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "cf-mail-storage"
+
+[vars]
+ADMIN_PASSWORD = "Changeyourpasswordbeforeusingcfmail"
+
+[assets]
+directory = "public"
